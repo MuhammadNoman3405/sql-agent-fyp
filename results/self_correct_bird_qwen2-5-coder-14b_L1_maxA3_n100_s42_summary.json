@@ -1,0 +1,20 @@
+{
+  "dataset": "bird",
+  "model": "qwen2-5-coder-14b",
+  "level": 1,
+  "max_attempts": 3,
+  "seed": 42,
+  "scored": 100,
+  "correct": 64,
+  "execution_accuracy": 0.64,
+  "wrong_result": 33,
+  "exec_error": 3,
+  "avg_attempts": 1.58,
+  "repaired_questions": 21,
+  "budget_curve": {
+    "0": 0.62,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.64
+  }
+}
