@@ -4,6 +4,8 @@
   "level": 0,
   "max_attempts": 3,
   "seed": 42,
+  "hints": false,
+  "fallback": false,
   "scored": 5,
   "correct": 3,
   "execution_accuracy": 0.6,
